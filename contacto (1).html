@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Texaco - Contacto</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Arial,sans-serif;
+    background:#f4f4f4;
+}
+
+header{
+    background:#c8102e;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+nav{
+    background:black;
+    padding:15px;
+}
+
+nav ul{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    list-style:none;
+    margin:0;
+    padding:0;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:#c8102e;
+}
+
+form{
+    background:white;
+    max-width:500px;
+    margin:40px auto;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.2);
+}
+
+input, textarea{
+    width:100%;
+    padding:12px;
+    margin:10px 0;
+    border:1px solid #ccc;
+    border-radius:5px;
+}
+
+.radio-group{
+    margin:15px 0;
+}
+
+button{
+    background:#c8102e;
+    color:white;
+    border:none;
+    padding:12px 20px;
+    cursor:pointer;
+    border-radius:5px;
+    font-size:16px;
+}
+
+button:hover{
+    background:black;
+}
+
+footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:15px;
+    margin-top:20px;
+}
+
+@media(max-width:768px){
+    nav ul{
+        flex-direction:column;
+        align-items:center;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Contacto Texaco</h1>
+</header>
+
+<nav>
+<ul>
+    <li><a href="index.html">Inicio</a></li>
+    <li><a href="servicios.html">Servicios</a></li>
+    <li><a href="productos (1).html">Productos</a></li>
+    <li><a href="promociones (1).html">Promociones</a></li>
+    <li><a href="contacto (1).html">Contacto</a></li>
+</ul>
+</nav>
+
+<form>
+
+<h2>Formulario de Contacto</h2>
+
+<input type="text" placeholder="Nombre completo" required>
+
+<input type="email" placeholder="Correo electrónico" required>
+
+<textarea rows="5" placeholder="Escribe tu mensaje"></textarea>
+
+<div class="radio-group">
+    <p><strong>¿Quieres comprar combustible?</strong></p>
+
+    <label>
+        <input type="radio" name="compra"> Sí
+    </label>
+
+    <br><br>
+
+    <label>
+        <input type="radio" name="compra"> No
+    </label>
+</div>
+
+<button type="submit">Enviar</button>
+
+</form>
+
+<footer>
+    <p>© 2026 Gasolinera Texaco</p>
+</footer>
+
+</body>
+</html>
